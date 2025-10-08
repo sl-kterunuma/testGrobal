@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_app_application">
+    <sys_app_application action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <category display_value="">Custom Applications</category>
+        <description>すぐ消します</description>
+        <device_type>browser</device_type>
+        <hint>すぐ消します</hint>
+        <name/>
+        <order/>
+        <roles>admin</roles>
+        <sys_class_name>sys_app_application</sys_class_name>
+        <sys_created_by>0018</sys_created_by>
+        <sys_created_on>2025-10-08 04:58:22</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>86e39f8883ec7610451db478beaad366</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>TestAppGrobal</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="TestAppGrobal" source="9d839f0883ec7610451db478beaad38e">9d839f0883ec7610451db478beaad38e</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="TestAppGrobal">9d839f0883ec7610451db478beaad38e</sys_scope>
+        <sys_update_name>sys_app_application_86e39f8883ec7610451db478beaad366</sys_update_name>
+        <sys_updated_by>0018</sys_updated_by>
+        <sys_updated_on>2025-10-08 04:58:22</sys_updated_on>
+        <title>TestAppGrobal</title>
+        <view_name/>
+    </sys_app_application>
+</record_update>
